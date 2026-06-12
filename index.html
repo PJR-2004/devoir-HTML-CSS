@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page d'inscription</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <section class="container-group">
+        <div class="count">    
+            <h1 id="card">Ready to start your success story?</h1>
+            <p>Signup to our website and start leafing through your favorite literature today!</p>
+            <form class="container1">
+                <div class="container-lab">
+                    <label for="nom" class="lab">Full name</label>
+                    <input type="text" id="nom" name="nom" placeholder="Jane Doe" class="container">
+                </div>
+
+                <div class="container-lab">
+                    <label for="email" class="lab">Email</label>
+                    <input type="email" id="email" name="email" placeholder="janedoe@mail.com" class="container">
+                </div>
+
+                <div class="container-lab">
+                    <label for="area" class="lab">Area of interest</label>
+                    <input type="text" id="area" name="area" class="container">
+                </div>
+                <div>
+                    <select id="area" required class="lab">
+                        <option value="frontend">Front-EndWeb Development</option>
+                    </select>
+                </div>
+
+                <div class="container2">
+                    <input type="checkbox" id="check" name="check" required>
+                    <label for="check" class="container2">I agree to the <a href="#">Terms & Conditions</a></label>
+                </div>
+ 
+                <button type="submit" class="btn">Sign up</button>
+            </form>
+        </div>
+        <div class="container1">
+            <img src="fille-avec-le-livre.png" alt="La dame avec le livre et le chat" width="350">
+        </div>
+    </section>
+</body>
+</html>
