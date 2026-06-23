@@ -28,6 +28,17 @@ body{
     color: rgb(150, 149, 149);
     font-size: 10px;   
 }
+.lab-select{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    outline: none;
+}
+.lab-select:focus{
+    border-bottom: 2px solid aqua;
+    outline: none;
+
+}
 .container{
     color: black;
     font-weight: bold;
@@ -46,15 +57,21 @@ body{
 }
 .container2 a{
     text-decoration: none;
-    color: aqua;
+    color: black;
     cursor: pointer;
+}
+.container2 a:hover{
+    color: rgb(62, 205, 252);
 }
 .btn{
     margin: 40px;
     padding: 10px 20px 10px 20px;
     border-radius: 30px;
-    background-color: aqua;
-    color: white;
     border: none;
+}
+.btn:hover{
     cursor: pointer;
+    background-color: rgb(62, 205, 252);
+    color: white;
+    
 }
